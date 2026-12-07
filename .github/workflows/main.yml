@@ -3,6 +3,11 @@ name: Build
 on:
   push:
   workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -23,3 +28,9 @@ jobs:
         with:
           name: LibroGuia-jar
           path: target/LibroGuia.jar
+
+      - name: Adjuntar el jar a la release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ github.event.release.tag_name }}" target/LibroGuia.jar --clobber
