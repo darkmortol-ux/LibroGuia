@@ -1,10 +1,9 @@
-name: Build
+name: Build y Release
 
 on:
   push:
+    branches: [main, master]
   workflow_dispatch:
-  release:
-    types: [published]
 
 permissions:
   contents: write
@@ -29,8 +28,12 @@ jobs:
           name: LibroGuia-jar
           path: target/LibroGuia.jar
 
-      - name: Adjuntar el jar a la release
-        if: github.event_name == 'release'
+      - name: Crear release automática
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload "${{ github.event.release.tag_name }}" target/LibroGuia.jar --clobber
+        run: |
+          TAG="v1.0.${{ github.run_number }}"
+          gh release create "$TAG" target/LibroGuia.jar \
+            --title "LibroGuia $TAG" \
+            --generate-notes \
+            --target "${{ github.sha }}"
