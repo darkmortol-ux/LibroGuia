@@ -1,0 +1,21 @@
+name: LibroGuia
+version: 1.0.0
+main: com.miplugin.libroguia.LibroGuia
+api-version: "1.21"
+author: German
+description: Libro guía in-game con la explicación de los plugins del servidor
+
+commands:
+  guia:
+    description: Abre la guía del servidor
+    usage: /guia [libro|reload]
+    aliases: [libro, guide]
+    permission: libroguia.usar
+
+permissions:
+  libroguia.usar:
+    description: Abrir la guía y pedir una copia del libro
+    default: true
+  libroguia.admin:
+    description: Recargar la guía con /guia reload
+    default: op

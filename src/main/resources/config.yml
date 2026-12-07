@@ -1,0 +1,278 @@
+# LibroGuia - configuración
+#
+# Códigos de color con &  (&l = negrita, &1 = azul oscuro, &8 = gris, &r = reiniciar).
+# Cada sección del libro está en "secciones". Para agregar un plugin nuevo:
+#   1. Copia un bloque completo de sección.
+#   2. Cámbiale el id (ej: "rangos"), el "titulo" y las "paginas".
+#   3. Usa /guia reload en el servidor.
+#
+# Cada página aguanta ~11 líneas cortas (unos 190 caracteres). Si te pasas,
+# el texto se corta: mejor divide en otra página.
+# El libro físico admite máximo 100 páginas en total.
+
+titulo-libro: "&0&lGuía del Servidor"
+autor: "Servidor"
+
+# Entrega una copia del libro a quien entra por primera vez al servidor
+dar-libro-primera-vez: true
+
+secciones:
+
+  eventos:
+    titulo: "Eventos"
+    paginas:
+      - |-
+        &l&1Eventos&r
+        Se activan solos, uno a la vez. No tienen comandos.
+        &lMeteoritos&r, &lInvasión de Mobs&r, &lNoche Eterna&r y &lTormenta Tóxica&r.
+      - |-
+        &l&1Cofre Supremo&r
+        Aparece cerca del 0,0 y el chat avisa sus coordenadas.
+        Click derecho para sacar los ítems. Dura unos 10 minutos.
+      - |-
+        &l&1Jefe Aleatorio&r
+        Aparece cerca de un jugador. Quien da el golpe final gana dinero, ítems y quizá una esencia de clase.
+      - |-
+        &l&1Mercado Negro&r
+        Un aldeano "Comerciante Misterioso" vende 50 ofertas. El stock es de todo el servidor: quien compra primero, se lo lleva.
+
+  bosses:
+    titulo: "Bosses"
+    paginas:
+      - |-
+        &l&1Bosses&r
+        Aparecen en puntos fijos cuando te acercas. Algunos piden varios jugadores juntos.
+        No tienen comandos.
+      - |-
+        &l&1Combate&r
+        Si mueres o te alejas mucho, el boss vuelve a su punto y se congela.
+        Al matarlo ganas XP y monedas, y suelta ítems al suelo.
+
+  clases:
+    titulo: "Clases"
+    paginas:
+      - |-
+        &l&1Clases&r
+        /clase elegir <clase>
+        /clase info
+        /clase mision
+        /clase mision abandonar
+        Clases: guerrero, mago, arquero, tanque, asesino, clerigo.
+      - |-
+        &l&1Las clases (1/3)&r
+        &lGuerrero:&r +4 corazones y +15% de daño. Habilidad: Grito de Guerra.
+        &lMago:&r +20% velocidad de ataque. Habilidad: Bola de Fuego.
+      - |-
+        &l&1Las clases (2/3)&r
+        &lArquero:&r más velocidad. Habilidad: Lluvia de Flechas.
+        &lTanque:&r +6 corazones. Habilidad: Escudo Sagrado.
+      - |-
+        &l&1Las clases (3/3)&r
+        &lAsesino:&r crítico por la espalda. Habilidad: Paso Sombrío.
+        &lClérigo:&r +2 corazones. Habilidad: Bendición Curativa.
+      - |-
+        &l&1Usar tu habilidad&r
+        Click derecho con tu Foco: hacha de hierro (Guerrero), vara de Blaze (Mago), arco (Arquero), escudo (Tanque), pluma (Asesino) o palo (Clérigo).
+      - |-
+        &l&1Cambiar de clase&r
+        La elección y 1 cambio son gratis. Luego necesitas una Estrella del Cambio en la hotbar. Sale en el Cofre Supremo.
+      - |-
+        &l&1Aldeano de Esencias&r
+        Click derecho para recibir una misión (matar, minar o entregar ítems). Al terminar, vuelve con él: 40% de ganar 1 o 2 esencias. Cooldown: 12 horas.
+      - |-
+        &l&1Más esencias&r
+        El Jefe Aleatorio (evento) también puede soltar una esencia de clase al azar.
+      - |-
+        &l&1Armadura de clase&r
+        Set de 4 piezas. Solo funciona con las 4 puestas. Cuesta 18 esencias.
+        C = cuero
+        E = esencia de tu clase
+        R = relleno de tu clase
+      - |-
+        &l&1Esencias (1/2)&r
+        &lGuerrero&r
+        E: Corazón de Furia
+        R: Blaze Powder
+        &lMago&r
+        E: Cristal Arcano
+        R: Amethyst Shard
+        &lArquero&r
+        E: Pluma Certera
+        R: Emerald
+      - |-
+        &l&1Esencias (2/2)&r
+        &lTanque&r
+        E: Núcleo Blindado
+        R: Iron Block
+        &lAsesino&r
+        E: Sombra Condensada
+        R: Ender Pearl
+        &lClérigo&r
+        E: Lágrima Sagrada
+        R: Ghast Tear
+      - |-
+        &l&1Casco y botas&r
+        &lCasco&r
+        [C][C][C]
+        [R][E][R]
+        [C][ ][C]
+        &lBotas&r
+        [C][ ][C]
+        [R][E][R]
+        [C][ ][C]
+      - |-
+        &l&1Pechera y pantalones&r
+        &lPechera base&r
+        [C][C][C]
+        [R][C][R]
+        [C][ ][C]
+        &lPantalones base&r
+        [C][R][C]
+        [C][C][C]
+        [ ][R][ ]
+      - |-
+        &l&1Lingote Especial&r
+        [E][E][E]
+        [E][N][E]
+        [E][E][E]
+        N = lingote de netherite
+      - |-
+        &l&1Herrería&r
+        Para la pechera y los pantalones: en la mesa de herrería pon la pieza base y el Lingote Especial de tu clase. Deja vacía la plantilla.
+
+  protecciones:
+    titulo: "Protecciones"
+    paginas:
+      - |-
+        &l&1Protecciones&r
+        Compra un palo y haz click derecho en el bloque que será el centro de tu zona.
+        /proteccion comprar 16 ($500)
+        /proteccion comprar 32 ($1500)
+      - |-
+        &l&1Comandos&r
+        /proteccion trust <jugador>: da acceso
+        /proteccion untrust <jugador>: quita acceso
+        /proteccion tp, info, listar y eliminar
+      - |-
+        &l&1Vidas&r
+        Empiezas con 15. Cada muerte resta 1. Con 0 quedas &cRAIDEADO&r: cualquiera abre tus cofres en tus protecciones.
+        /vidas [jugador]
+        /vidas comprar
+      - |-
+        &l&1Vidas extra&r
+        Ganas 1 vida cada 500 días jugados, o la compras con /vidas comprar ($50,000 por vida).
+      - |-
+        &l&1TNT de Uso Pesado&r
+        Es la única TNT que rompe zonas protegidas.
+        &lPaso 1: Polvo&r
+        [P][P][P]
+        [P][P][P]
+        [P][P][P]
+        P = pólvora
+      - |-
+        &l&1Paso 2: la TNT&r
+        [H][S][H]
+        [B][T][B]
+        [H][M][H]
+        H: Polvo de Ignición
+        S: hilo
+        B: polvo de Blaze
+        T: TNT normal
+        M: crema de magma
+
+  aldeano-netherite:
+    titulo: "Aldeano Netherite"
+    paginas:
+      - |-
+        &l&1Aldeano Netherite&r
+        Click derecho para recibir 1 misión (50 en total). El progreso se ve en una bossbar.
+        /aldeano mision
+        /aldeano abandonar
+      - |-
+        &l&1Intercambio base&r
+        Al completar la misión: pieza de diamante + 2 a 8 lingotes de netherite = pieza de netherite.
+      - |-
+        &l&1Intercambio mejorado&r
+        Lo mismo + 1 plantilla de mejora de netherite = pieza de netherite con encantamientos de nivel 4 a 6.
+        Luego recibes otra misión.
+
+  kits:
+    titulo: "Kits"
+    paginas:
+      - |-
+        &l&1Kits&r
+        Paquetes de equipo que puedes reclamar o comprar.
+        /kitsp: menú principal
+        /kitsp lista: tus kits
+        /kitsp staff: kits de staff
+        /kitsp <nombre>: reclama un kit
+      - |-
+        &l&1Tipos de kit&r
+        &lUsuarios:&r pueden tener cooldown (1 hora, 1 día, 1 semana o 1 mes) y algunos se compran con dinero.
+        &lStaff:&r se reclaman directo, sin cooldown ni costo.
+      - |-
+        &l&1Qué traen&r
+        Armadura, armas, herramientas, pociones y comida, con encantamientos hasta nivel 100 y efectos especiales.
+        Solo ves los kits que tu rango permite.
+
+  realmines:
+    titulo: "RealMines"
+    paginas:
+      - |-
+        &l&1RealMines&r
+        Minas que se rellenan solas: mina sus bloques y, al reiniciarse, vuelven a aparecer.
+        Hay minas de bloques, de cultivos y de estructuras.
+      - |-
+        &l&1Reinicio de minas&r
+        Una mina se reinicia por tiempo (cada cierto número de segundos) o al llegar a cierto porcentaje minado.
+        Si estás dentro, puede que te saquen antes de rellenarse.
+      - |-
+        &l&1Carteles de mina&r
+        Los carteles con [RealMines] se actualizan solos: muestran el tiempo para el próximo reinicio, los bloques que quedan, el % minado y barras de progreso.
+      - |-
+        &l&1Recompensas&r
+        Algunos bloques pueden darte dinero, ítems o activar un comando al romperlos, a veces con cierta probabilidad.
+        Otros no sueltan nada o no se pueden romper.
+      - |-
+        &l&1Comandos&r
+        /rm tp <mina>: ir a una mina
+        /rm stats: tus estadísticas
+        /rm achievements: tus logros
+        /rm top: ranking
+        Algunos dependen de tu rango.
+      - |-
+        &l&1Estadísticas y logros&r
+        Se cuentan los bloques que minas, en total y por tipo. Al cumplir objetivos desbloqueas logros, y algunos dan premios.
+      - |-
+        &l&1Ranking&r
+        /rm top abre el ranking de quienes más han minado, en total o por material.
+        Con /rm viewstats <jugador> ves las estadísticas de otro, si tu rango lo permite.
+      - |-
+        &l&1Minas privadas&r
+        Puedes tener tu propia mina, una copia de una plantilla, solo para ti y los jugadores que invites.
+        /pmine abre el menú.
+      - |-
+        &l&1Reclamar una mina&r
+        /pmine claim <plantilla>
+        /pmine tp: ir a tu mina
+        /pmine manage: administrarla
+        /pmine info: ver tiempos
+      - |-
+        &l&1Tus invitados&r
+        /pmine trust <jugador>: deja entrar a alguien
+        /pmine untrust <jugador>: le quita el acceso
+        /pmine trusted: ver tus invitados
+      - |-
+        &l&1Duración&r
+        Según la plantilla, tu mina dura:
+        • hasta que la liberes
+        • un tiempo limitado
+        • hasta que salgas del juego
+        Reclamarla puede costar dinero.
+      - |-
+        &l&1Extender y liberar&r
+        /pmine extend: renueva una mina de tiempo limitado (cuesta dinero).
+        /pmine release: renuncias a tu mina y quizá recibes un reembolso.
+      - |-
+        &l&1Reglas&r
+        Solo tú y tus invitados pueden minar o ir a tu mina. Nadie puede construir ni romper bloques fuera de las minas.
